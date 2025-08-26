@@ -67,4 +67,17 @@ describe("MinePlacementAlgorithm", () => {
       algorithm.placeMines(rows, cols, mineCount);
     }).toThrow("Mine count cannot exceed total number of cells");
   });
+
+  test("should validate minimum grid size", () => {
+    // Arrange
+    const algorithm = new MinePlacementAlgorithm();
+    const invalidRows = 0;
+    const invalidCols = 0;
+    const mineCount = 1;
+
+    // Act & Assert
+    expect(() => {
+      algorithm.placeMines(invalidRows, invalidCols, mineCount);
+    }).toThrow("Grid dimensions must be positive numbers");
+  });
 });

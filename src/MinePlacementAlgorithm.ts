@@ -8,6 +8,11 @@ export interface Cell {
 // Mine Placement Algorithm for Minesweeper
 export class MinePlacementAlgorithm {
   placeMines(rows: number, cols: number, mineCount: number): Cell[][] {
+    // Validate grid dimensions
+    if (rows <= 0 || cols <= 0) {
+      throw new Error("Grid dimensions must be positive numbers");
+    }
+
     // Validate input parameters
     const totalCells = rows * cols;
     if (mineCount > totalCells) {
