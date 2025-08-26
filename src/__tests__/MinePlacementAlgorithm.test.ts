@@ -22,4 +22,49 @@ describe("MinePlacementAlgorithm", () => {
 
     expect(actualMineCount).toBe(mineCount);
   });
+
+  test("should handle edge case when mine count equals total cells", () => {
+    // Arrange
+    const algorithm = new MinePlacementAlgorithm();
+    const rows = 3;
+    const cols = 3;
+    const totalCells = rows * cols; // 9 cells
+    const mineCount = totalCells; // All cells should be mines
+
+    // Act
+    const board = algorithm.placeMines(rows, cols, mineCount);
+
+    // Assert
+    let actualMineCount = 0;
+    for (let row = 0; row < rows; row++) {
+      for (let col = 0; col < cols; col++) {
+        if (board[row][col].isMine) {
+          actualMineCount++;
+        }
+      }
+    }
+
+    expect(actualMineCount).toBe(mineCount);
+
+    // Every cell should be a mine
+    for (let row = 0; row < rows; row++) {
+      for (let col = 0; col < cols; col++) {
+        expect(board[row][col].isMine).toBe(true);
+      }
+    }
+  });
+
+  test("should throw error when mine count exceeds total cells", () => {
+    // Arrange
+    const algorithm = new MinePlacementAlgorithm();
+    const rows = 3;
+    const cols = 3;
+    const totalCells = rows * cols; // 9 cells
+    const mineCount = totalCells + 1; // 10 mines, impossible
+
+    // Act & Assert
+    expect(() => {
+      algorithm.placeMines(rows, cols, mineCount);
+    }).toThrow("Mine count cannot exceed total number of cells");
+  });
 });

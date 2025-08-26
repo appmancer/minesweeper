@@ -1,13 +1,13 @@
 {
-  "cycle_number": 1,
+  "cycle_number": 3,
   "phase": "commit-validating",
-  "test_description": "should place correct number of mines on the board",
-  "started": "2025-08-26T17:03:35+01:00",
+  "test_description": "should throw error when mine count exceeds total cells",
+  "started": "2025-08-26T17:06:20+01:00",
   "ticket": "COO-12",
   "confirmed": true,
-  "confirmed_at": "2025-08-26T16:03:35Z",
-  "green_started": "2025-08-26T16:04:15Z",
+  "confirmed_at": "2025-08-26T16:06:20Z",
+  "green_started": "2025-08-26T16:07:48Z",
   "green_confirmed": true,
-  "green_confirmed_at": "2025-08-26T16:04:15Z",
-  "commit_started": "2025-08-26T16:05:15Z"
+  "green_confirmed_at": "2025-08-26T16:07:48Z",
+  "commit_started": "2025-08-26T16:08:18Z"
 }

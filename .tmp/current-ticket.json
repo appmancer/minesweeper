@@ -2,7 +2,7 @@
   "ticket": "COO-12",
   "title": "Mine Placement Algorithm",
   "domain": "minesweeper",
-  "phase": "tdd-red-cycle-1",
+  "phase": "tdd-red-cycle-3",
   "branch": "dev",
   "started_at": "2025-01-26T17:00:00Z"
 }

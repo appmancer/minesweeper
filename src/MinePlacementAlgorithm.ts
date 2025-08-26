@@ -8,6 +8,12 @@ export interface Cell {
 // Mine Placement Algorithm for Minesweeper
 export class MinePlacementAlgorithm {
   placeMines(rows: number, cols: number, mineCount: number): Cell[][] {
+    // Validate input parameters
+    const totalCells = rows * cols;
+    if (mineCount > totalCells) {
+      throw new Error("Mine count cannot exceed total number of cells");
+    }
+
     // Create empty board
     const board: Cell[][] = [];
     for (let row = 0; row < rows; row++) {
