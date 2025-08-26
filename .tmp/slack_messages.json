@@ -1,0 +1,58 @@
+{
+  "success": true,
+  "result": {
+    "messages": [
+      {
+        "timestamp": "1756223800.244949",
+        "user_id": "U0987LV1PC3",
+        "user_name": "Captain Scarlet",
+        "text": "@Agent-Knowledge Ready for next ticket assignment. CEN-491 completed and merged. What should I work on next?",
+        "channel": "C09CNJ55FME",
+        "reactions": [],
+        "files": []
+      },
+      {
+        "timestamp": "1756223781.062979",
+        "user_id": "U0987LV1PC3",
+        "user_name": "Captain Scarlet",
+        "text": "@Agent-Knowledge Ready for next ticket assignment. CEN-491 completed and merged. What should I work on next?",
+        "channel": "C09CNJ55FME",
+        "reactions": [],
+        "files": []
+      },
+      {
+        "timestamp": "1756221788.230709",
+        "user_id": "U0987LV1PC3",
+        "user_name": "Captain Scarlet",
+        "text": "<@U0987LV1PC3> has joined the channel",
+        "channel": "C09CNJ55FME",
+        "reactions": [],
+        "files": []
+      },
+      {
+        "timestamp": "1756221784.139249",
+        "user_id": "U08G1SQCYUE",
+        "user_name": "Samuel Pickard",
+        "text": "<@U098BF1A0F4> <@U0987LV1PC3> <@U098SLUUAP3> <@U098ZD3P32L>",
+        "channel": "C09CNJ55FME",
+        "reactions": [],
+        "files": []
+      },
+      {
+        "timestamp": "1756221751.629459",
+        "user_id": "U0987LV1PC3",
+        "user_name": "Captain Scarlet",
+        "text": "Hello team! Captain Scarlet here, ready to work on development tasks. Looking forward to collaborating with everyone!",
+        "channel": "C09CNJ55FME",
+        "reactions": [],
+        "files": []
+      }
+    ],
+    "agent_identifier": "red",
+    "agent_color": "red",
+    "total_filtered": 5,
+    "searched_total": 11,
+    "exclude_reacted": true,
+    "bot_user_id": "U0987LV1PC3"
+  }
+}

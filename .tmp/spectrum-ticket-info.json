@@ -1,0 +1,10 @@
+{
+  "ticket_id": "COO-12",
+  "ticket_title": "Mine Placement Algorithm",
+  "ticket_file": "./COO-12_Mine_Placement_Algorithm.md",
+  "description": "Implement the core algorithm for randomly placing mines across the minesweeper game board with configurable density and grid size support.",
+  "labels": ["backend", "implementation"],
+  "domain": "minesweeper",
+  "source": "slack",
+  "discovered_at": "2025-01-26T12:30:00Z"
+}
